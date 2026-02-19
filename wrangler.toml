@@ -1,0 +1,10 @@
+name = "cf-demo-steam"
+main = "src/index.js"
+compatibility_date = "2024-03-18"
+
+[vars]
+ENVIRONMENT = "production"
+# Assuming same account for now, but user might need to change these
+ACCOUNT_ID = "13ebdde3f1c7214069372d80970c4b28"
+AUTORAG_NAME = "cf-demo-steam" # Updated for steam
+AI_SEARCH_TOKEN = "MTbNwYCKPZ7Xu_1tsQnIHWi1reFEdnaw1ldlCPCG"
